@@ -142,8 +142,10 @@ Menu page
 </html>
 ```
 # OUTPUT:
-![
-](<Screenshot 2026-12-04 205602.png>)
-![alt text](<Screenshot 2026-12-04 205614.png>)
+
+
+![Home Page](website/Screenshot%202026-12-04%20205602.png)
+
+![Menu Page](website/Screenshot%202026-12-04%20205614.png)
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
