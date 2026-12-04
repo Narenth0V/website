@@ -144,8 +144,8 @@ Menu page
 # OUTPUT:
 
 
-![Home Page](website/Screenshot%202026-12-04%20205602.png)
+![Home Page](website/q.png)
 
-![Menu Page](website/Screenshot%202026-12-04%20205614.png)
+![Menu Page](website/w.png)
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
